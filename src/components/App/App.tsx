@@ -24,10 +24,13 @@ export default function App() {
   }, 500);
 
   const { data, isLoading, isError } = useQuery({
-    queryKey: ['notes', page, search],
-    queryFn: () => fetchNotes({ page, search }),
-  });
+  queryKey: ['notes', page, search],
 
+  queryFn: () => fetchNotes({ page, search }),
+
+  placeholderData: previousData => previousData,
+});
+  
   return (
     <div className={css.app}>
       <header className={css.toolbar}>

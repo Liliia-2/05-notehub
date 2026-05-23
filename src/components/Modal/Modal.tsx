@@ -19,7 +19,8 @@ export default function Modal({
   children,
   onClose,
 }: ModalProps) {
-  useEffect(() => {
+    useEffect(() => {
+    document.body.style.overflow = 'hidden';
     const handleEscape = (
       event: KeyboardEvent
     ): void => {
@@ -30,7 +31,8 @@ export default function Modal({
 
     window.addEventListener('keydown', handleEscape);
 
-    return () => {
+        return () => {
+      document.body.style.overflow = 'auto';
       window.removeEventListener(
         'keydown',
         handleEscape
