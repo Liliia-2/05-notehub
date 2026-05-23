@@ -3,9 +3,9 @@ import type { Note, NoteTag } from '../types/note';
 
 axios.defaults.baseURL = 'https://notehub-public.goit.study/api';
 
-const token = import.meta.env.VITE_NOTEHUB_TOKEN;
+// const token = import.meta.env.VITE_NOTEHUB_TOKEN;
 
-axios.defaults.headers.common.Authorization = `Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InBsdi04NkB1a3IubmV0IiwiaWF0IjoxNzc5NTU2NDYyfQ.AXSxBLngluns4Mtn59wWlI-GNGz2_3QR7iC6OV71TQs`;
+axios.defaults.headers.common.Authorization = `Bearer import.meta.env.VITE_NOTEHUB_TOKEN`;
 
 export interface FetchNotesResponse {
   notes: Note[];
